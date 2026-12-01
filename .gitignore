@@ -6,6 +6,7 @@
 # Dependencies
 node_modules/
 target/
+.m2/
 dist/
 build/
 
@@ -22,3 +23,6 @@ npm-debug.log*
 # Temporary files
 *.tmp
 *.temp
+
+# TypeScript build cache
+*.tsbuildinfo

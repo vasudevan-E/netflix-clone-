@@ -38,7 +38,7 @@
 
 | ID | Title | Assigned To | Started |
 | :--- | :--- | :--- | :--- |
-| INFRA-00 | Project scaffolding & repo structure | architect | 2026-11-25 |
+| — | — | — | — |
 
 ---
 
@@ -47,6 +47,12 @@
 | ID | Title | Completed | PR |
 | :--- | :--- | :--- | :--- |
 | — | Dev environment setup (JDK 21, Maven, MySQL, Redis, FFmpeg, Node) | 2026-11-25 | — |
+| INFRA-00 | Project scaffolding & repo structure | 2026-11-30 | — |
+| INFRA-02 | Flyway V1 & V2 schema + seed migrations | 2026-11-30 | — |
+| AUTH-01/02/03 | User registration, JWT login, multi-profile CRUD | 2026-11-30 | — |
+| CAT-01/02/03 | Title, Genre, Season, Episode entities + Home/Search APIs | 2026-11-30 | — |
+| PLAY-01/03 | Entitlement check, playback info, watch progress & watchlist | 2026-11-30 | — |
+| FE-01/02/03/04 | React Auth, Profiles, Browse, Title Detail & HLS.js Player | 2026-11-30 | — |
 
 ---
 
